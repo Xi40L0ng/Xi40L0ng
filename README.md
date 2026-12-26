@@ -2,7 +2,7 @@
 
 Je travaille sur la donnée et l'open data. J'ai été apprenti chargé de données au ministère de l'Intérieur (DTNUM), en parallèle du master MIKS de Paris 1 Panthéon-Sorbonne.
 
-Ici, je publie des projets d'analyse en R, repris de mes cours, et des jeux pour le navigateur.
+Ici, je publie des projets d'analyse de données et de textes, repris de mes cours, et des jeux pour le navigateur.
 
 ## Analyse de données
 
@@ -26,6 +26,8 @@ Ici, je publie des projets d'analyse en R, repris de mes cours, et des jeux pour
   </tr>
 </table>
 
+**[Le nucléaire dans la presse française](https://github.com/Xi40L0ng/nucleaire-presse-iramuteq)** : quels mots pour parler du nucléaire ? Analyse textuelle de 101 articles avec IRaMuTeQ, projet à trois.
+
 ## Jeux dans le navigateur
 
 - **[Sakkā Kurikku · Underdogs](https://xi40l0ng.github.io/Sakka_Kurikku/)** : du foot à cinq, en solo ou en ligne à deux. Développé avec Claude. [Code](https://github.com/Xi40L0ng/Sakka_Kurikku)
@@ -33,4 +35,4 @@ Ici, je publie des projets d'analyse en R, repris de mes cours, et des jeux pour
 
 ## Outils
 
-R · Shiny · Python · JavaScript · HTML/CSS
+R · Shiny · IRaMuTeQ · Python · JavaScript · HTML/CSS
