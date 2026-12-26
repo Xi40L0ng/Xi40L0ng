@@ -1,16 +1,36 @@
-## Hi there 👋
+# Bonjour, moi c'est Alexandre 👋
 
-<!--
-**Xi40L0ng/Xi40L0ng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je travaille sur la donnée et l'open data. J'ai été apprenti chargé de données au ministère de l'Intérieur (DTNUM), en parallèle du master MIKS de Paris 1 Panthéon-Sorbonne.
 
-Here are some ideas to get you started:
+Ici, je publie des projets d'analyse en R, repris de mes cours, et des jeux pour le navigateur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Analyse de données
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Xi40L0ng/movie-recommender"><img src="https://raw.githubusercontent.com/Xi40L0ng/movie-recommender/main/docs/preview.png" alt="Application de recommandation de films"></a>
+      <br><b><a href="https://github.com/Xi40L0ng/movie-recommender">Après le générique</a></b>
+      <br>Trois façons de recommander un film, comparées sur les données MovieLens.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Xi40L0ng/bakery-basket-analysis"><img src="https://raw.githubusercontent.com/Xi40L0ng/bakery-basket-analysis/main/docs/preview.png" alt="Application d'analyse des paniers d'une boulangerie"></a>
+      <br><b><a href="https://github.com/Xi40L0ng/bakery-basket-analysis">À la boulangerie</a></b>
+      <br>Quels produits se retrouvent sur le même ticket, et quel test mener en boutique ?
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Xi40L0ng/DivorceGuessr"><img src="https://raw.githubusercontent.com/Xi40L0ng/DivorceGuessr/main/docs/preview.png" alt="Application de comparaison de modèles de classification"></a>
+      <br><b><a href="https://github.com/Xi40L0ng/DivorceGuessr">DivorceGuessr</a></b>
+      <br>Un exercice de classification : 15 questions suffisent-elles, comparées à 54 ?
+    </td>
+  </tr>
+</table>
+
+## Jeux dans le navigateur
+
+- **[Sakkā Kurikku · Underdogs](https://xi40l0ng.github.io/Sakka_Kurikku/)** : du foot à cinq, en solo ou en ligne à deux. Développé avec Claude. [Code](https://github.com/Xi40L0ng/Sakka_Kurikku)
+- **[Mastermind](https://xi40l0ng.github.io/Projet_Mastermnd/)** : version web, et version console d'origine en Python. [Code](https://github.com/Xi40L0ng/Projet_Mastermnd)
+
+## Outils
+
+R · Shiny · Python · JavaScript · HTML/CSS
