@@ -29,7 +29,7 @@ Ici, je publie des projets d'analyse en R, repris de mes cours, et des jeux pour
 ## Jeux dans le navigateur
 
 - **[Sakkā Kurikku · Underdogs](https://xi40l0ng.github.io/Sakka_Kurikku/)** : du foot à cinq, en solo ou en ligne à deux. Développé avec Claude. [Code](https://github.com/Xi40L0ng/Sakka_Kurikku)
-- **[Mastermind](https://xi40l0ng.github.io/Projet_Mastermnd/)** : version web, et version console d'origine en Python. [Code](https://github.com/Xi40L0ng/Projet_Mastermnd)
+- **[Mastermind](https://xi40l0ng.github.io/Projet_Mastermind/)** : version web, et version console d'origine en Python. Développé avec Claude pour l'interface. [Code](https://github.com/Xi40L0ng/Projet_Mastermind)
 
 ## Outils
 
