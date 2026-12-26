@@ -2,9 +2,11 @@
 
 Je travaille sur la donnée et l'open data. J'ai été apprenti chargé de données au ministère de l'Intérieur (DTNUM), en parallèle du master MIKS de Paris 1 Panthéon-Sorbonne.
 
-Ici, je publie des projets d'analyse de données et de textes, repris de mes cours, et des jeux pour le navigateur.
+Ici, je publie des projets d'analyse de données et de textes, pour la plupart repris de mes cours, et des jeux pour le navigateur.
 
 ## Analyse de données
+
+**[Élus à la loupe](https://xi40l0ng.github.io/elus-a-la-loupe/)** : qui sont les maires et les conseillers départementaux et régionaux ? Un récit interactif sur leur âge, la parité et leurs professions, avec une carte par département, à partir de données ouvertes. [Code](https://github.com/Xi40L0ng/elus-a-la-loupe)
 
 <table>
   <tr>
